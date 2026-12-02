@@ -5,7 +5,7 @@ go 1.26.10
 require (
 	filippo.io/mldsa v1.0.0
 	github.com/lestrrat-go/dsig v1.4.0
-	github.com/lestrrat-go/jwx/v4 v4.6.0
+	github.com/lestrrat-go/jwx/v4 v4.7.0
 	github.com/stretchr/testify v1.12.1
 )
 
